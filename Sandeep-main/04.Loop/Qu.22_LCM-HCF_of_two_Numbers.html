@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <title> L.C.M. & H.C.F. of two Numbers :</title>
+    </head>
+    <body>
+        <h1> L.C.M. & H.C.F. of two Numbers : </h1>
+        <script>
+    // ++++++++++++++ Input by User ++++++++++++++++++++++++
+        let num1 = parseInt(prompt("Enter the First Number : "));
+        let num2 = parseInt(prompt("Enter the Second Number : "));
+        let lcm, hcf;
+
+        // Call HCF:
+        hcf= funHcf(num1, num2);
+        // Call LCM:
+        funLcm(num1, num2, hcf)
+    // ++++++++++++++++ Calculate H.C.F. +++++++++++++++++++++++++
+        function funHcf(num1,num2) {
+            while(num2>0) {
+                let temp = num2;
+                num2 = num1 % num2;
+                num1 = temp;
+            }
+            return(num1);
+        }
+        // +++++++++++++ Calculate L.C.M. ++++++++++++++++++++++
+            function funLcm(num1,num2 ,hcf) {
+                while (num2 > 0) {
+                     let lcm = (num1*num2)/hcf;
+                    document.write("LCM= "+ lcm)            
+                    document.write("<br>HCF= "+ lcm)            
+            }
+        }
+    </script>
+    </body>
+</html>

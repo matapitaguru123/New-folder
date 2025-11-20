@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <title> Prime Numbers between two Limits</title>
+    </head>
+    <body>
+        <h1> Prime Numbers between two Limits : </h1>
+        <script> 
+        let num1 = parseInt(prompt("Enter your Lower Limit :"));
+        let num2 = parseInt(prompt("Enter Your Higher Limit :"));
+        while (num1<=num2) {
+            num = num1;
+            let isPrimeNumber = true;
+            for (i=2; i<= num/2; i++) {
+                if (num % i == 0) {
+                    isPrimeNumber = false;
+                    break;
+                }
+            }
+                if (isPrimeNumber) {
+                    document.write(num + "<br>");
+                }
+             num1++;
+            }
+            
+    </script>
+    </body>
+</html>

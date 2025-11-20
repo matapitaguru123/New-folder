@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Qu.19_Armstrong_Number_between_two_limits</title>
+    </head>
+    <body>
+        <h2> Qu.19_Armstrong_Number_between_two_limits : </h2>
+        <script> 
+        let limit_1 = parseInt(prompt("Enter the Lower Limit = "));
+        let limit_2 = parseInt(prompt("Enter the Higher Limit = "));
+    //    while(limit_1<=limit_2) {
+    //         let dup = limit_1;
+    //         let argNum = dup, sum = 0;
+    //     while(dup>0) {
+    //         let temp = dup % 10;
+    //         sum = sum + Math.pow(temp,3);
+    //         dup = Math.floor(dup/10);
+
+    //     }
+    //         if (sum == argNum) {
+    //             document.write(sum + " - is an Amstron Number." + "<br>");
+    //         } 
+    //         limit_1++;
+    //         }
+            for ( var num = limit_1; num <= limit_2; num++) {
+                var sum = 0;
+                var power = num.toString().length;
+                var temp = num;
+
+            while(temp>0) {
+                var digits = temp %10;
+                sum = sum + (digits**power);
+                temp = Math.floor(temp/10);
+            }
+            var dup = num;
+            if (dup == sum) {
+                document.write("Entered Number " + sum + " is an armstrong Number.<br>")
+            }
+            }
+    </script>
+    </body>
+</html>

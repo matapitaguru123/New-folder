@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <title>Perfect_Number_between_two_limits</title>
+    </head>
+    <body>
+        <h1> Qu.20_Perfect_Number_between_two_limits :</h1>
+        <script>
+        let num1 = parseInt(prompt("Enter your Lower limit :"));
+        let num2 = parseInt(prompt("Enter your Higher limit : "));
+        while (num1< num2) {
+            var check = 0;
+            var num = num1;
+            for (i=1 ; i<num; i++) {
+                if (num%i ===0) {
+                    check = check +i; 
+                }
+            }
+         if ( num === check) document.write("<br> Perfect Number : "+num); 
+         num1++;
+        }
+    </script>
+    </body>
+</html>

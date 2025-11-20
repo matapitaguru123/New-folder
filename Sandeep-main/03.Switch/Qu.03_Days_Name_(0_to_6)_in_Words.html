@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Qu.03_Days_Name</title>
+</head>
+<body>
+    <h1>Qu.03_Days_Name_in_Words</h1>
+    <script>
+// ++++++++++++ Input by User ++++++++++++++
+        let digit = parseInt(prompt("Enter the Disit as Denoting a day : ( 0 to 6)"));
+        let day;
+// +++++++ Perform Operation Using Switch +++++++++
+        switch(digit) {
+            case 0:
+                day = "SUNDAY";
+                break;
+            case 1:
+                day = "MONDAY";
+                break;
+            case 2:
+                day = "TUESDAY";
+                break;
+            case 3:
+                day = "WEDNESDAY";
+                break;
+            case 4:
+                day = "THURSDAY";
+                break;
+            case 5:
+                day = "FRIDAY";
+                break;
+            case 6:
+                day = "SUTURDAY";
+                break;
+            default: 
+                day = "You have entered a wrong digit";
+        }
+// ++++++++ Display the Result ++++++++++
+        document.write("You have entered : " +digit+ " & Your Result in Word form is " +day);
+    </script>
+</body>
+</html>

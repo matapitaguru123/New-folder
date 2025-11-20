@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <title>Sum_of_elements_in_Array</title>
+    </head>
+    <body>
+        <h2> Sum_of_elements_in_Array : </h2>
+        <script>
+        var a, i, n, sum = 0;
+        n = parseInt(prompt(" Enter the limits :"));
+        a = new Array (n);
+        for (i=0;i<n; i++) {
+            a[i] = parseInt(prompt("Enter the Arrey limits : "));
+            sum += a[i]
+        } 
+            document.write(" The Array elements are : ");
+            for (i=0; i<n; i++) {
+                document.write(a[i] + ", ")
+            }
+            document.write("<br> Sum of Array Elements are : " + sum);
+    </script>
+
+    </body>
+</html>

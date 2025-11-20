@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Qu.04_Month's_Name</title>
+</head>
+<body>
+    <h1>Qu.04_Month's_Name_(0_to_12)In_word Using switch.</h1>
+    <script>
+// +++++++++++ Input by User +++++++++++++
+        let digit = parseInt(prompt("Enter the Digit as Denoting a Month : (1 to 12)"));
+        let month;
+// +++++++ Perform Operation Using Switch ++++++++
+        switch (digit){
+            case 1: 
+                month = "JANUARY";
+                break;
+            case 2: 
+                month = "FEBRUARY";
+                break;
+            case 3: 
+                month = "MARCH";
+                break;
+            case 4: 
+                month = "APRIL";
+                break;
+            case 5: 
+                month = "MAY";
+                break;
+            case 6:
+                month = "JUNE";
+                break;
+            case 7:
+                month = "JULY";
+                break;
+            case 8:
+                month = "AUGUST";
+                break;
+            case 9:
+                month = "SEPTEMBER";
+                break;
+            case 10: 
+                month = "OCTOBER";
+            case 11: 
+                month = "NOVEMBER";
+                break;
+            case 12: 
+                month = "DECEMBER";
+                break;
+            default: 
+                month = " Error!! You have entered a wrong Input."
+        }
+// ++++++++ Display the Result ++++++++++
+        document.write("You have entered : " +digit+ ". & Your Result is in Word form : " + month);
+    </script>
+</body>
+</html>

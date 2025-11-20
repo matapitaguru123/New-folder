@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Temperature Coversion</title>
+</head>
+<body>
+    <h2>Temperature Coversion</h2>
+    <script>
+    // Take Input from User..................................
+        let temp =parseInt(prompt("Enter Temperature Value :"));
+        let choice =prompt("Type 'C' to convert Celsius to Fahrenhit or 'F' Fahrenhit into Celsius.");
+
+        if(choice=== "C" || choice=== "c"){
+        // Celsius to Fahrenhit..............................
+            let f = ( temp + 9/5)+32;
+            document.write( temp + "C ="+ f.toFixed(2) + "F");
+
+            } else if (choice === "F" || choice === "f"){
+        // Fahrenhit to Celsius
+            let c = ( temp - 32)*5/9;
+            document.write( temp + "°F = " + c.toFixed(2) + "°c" );
+            } else { (document.write("Invalid Choice! Please Enter correct Fahrenhit or Celsius Value"))
+        }
+    </script>
+</body>
+</html>

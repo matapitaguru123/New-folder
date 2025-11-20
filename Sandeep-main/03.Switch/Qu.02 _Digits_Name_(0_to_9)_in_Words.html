@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Qu.02 Digits_Name</title>
+</head>
+<body>
+    <h1> Qu.02 Digits in Words</h1>
+    <script>
+// +++++++++++ Input by User +++++++++++++
+    let digit = parseInt(prompt("Enter the Disit : ( 0 to 9)")); 
+    let digit_in_words;
+// +++++++ Perform Operation Using Switch +++++++++
+        switch(digit) {
+        case 0: 
+            digit_in_words =" ZERO";
+            break;
+            
+        case 1: 
+            digit_in_words =" ONE";
+            break;
+        case 2: 
+            digit_in_words =" TWO";
+            break;
+         case 3: 
+            digit_in_words =" THREE";
+            break;
+        case 4: 
+            digit_in_words =" FOUR";
+            break;
+        case 5: 
+            digit_in_words =" FIVE";
+            break;
+        case 6: 
+            digit_in_words =" SIX";
+            break;
+        case 7: 
+            digit_in_words =" SEVEN";
+            break;
+        case 8: 
+            digit_in_words =" EIGHT";
+            break;
+        case 9: 
+            digit_in_words =" NINE";
+            break;
+        case 'Default': 
+            digit_in_words =" Error! You entered Wrong.";
+            break;
+        }
+// ++++++++ Display the Result ++++++++++
+    document.write("You have enter : "+ digit + " & Your Result in Word form is = " + digit_in_words+ "");
+         
+    </script>
+</body>
+</html>

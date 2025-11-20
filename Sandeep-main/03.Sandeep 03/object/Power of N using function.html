@@ -1,0 +1,138 @@
+<!-- <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<!-- </html> -->
+<!-- <html>
+<head>
+<center><h3> N<sup>th</sup> POWER OF A NUMBER</h3>
+</head>
+<script>
+var i,p;
+function power(x,n)
+{
+ for(i=1,p=1;i<=n;i++)
+ {
+ p=p*x;
+ }
+return p;
+}
+</script>
+</head>
+<body>
+<script>
+    var n,x;
+x=parseInt(prompt("Enter the number"));
+n=parseInt(prompt("Enter the exponent"));
+document.write("<br><br>Enter the number :"+x);
+document.write("<br><br>Enter the exponent :"+n);
+p=power(x,n);
+document.write("<br><br>"+x+"<sup>"+n+"</sup>="+p);
+</script>
+</body>
+</center>
+</html> --> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Factorial of a Number </title>
+    </head>
+    <body>
+        <h1>Factorial of Number </h1>
+        <script>
+        let num;
+        num = parseInt(prompt("Enter the Number : "));
+        let fact = 1;
+        document.write("Factorial of " +num+ " is : ");
+
+        for(i=1;i<=num; i++) { //
+            fact = fact*i;
+            document.write(num);
+            if(num==i) break;
+            document.write(" x ");
+            
+        }
+        
+        document.write(" = "+ fact);
+    </script>
+    </body>
+</html> -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+ <title>Factorial Using Recursion</title>
+</head>
+<body>
+<script>
+
+
+
+ // Recursive function to calculate factorial
+ function factorial(n) { //5 
+ if (n === 0 || n === 1) {
+ return 1; // Base case
+ } else {
+ return n * factorial(n - 1); // Recursive case
+    //  5 * 4 3 3
+ }
+ }
+
+
+
+
+ // Take user input
+ let num = parseInt(prompt("Enter a number to calculate factorial:"));
+ // Validate input
+ if (isNaN(num) || num < 0) {
+ document.write("Please enter a valid non-negative number.");
+ } else {
+ let result = factorial(num); //5
+ document.write("Factorial of " + num + " is: " + result);
+ }
+</script>4
+</body>
+</html> -->
+
+<!-- 
+<html lang="en">
+<head>
+    
+    <title>Arrow Function Demo</title>
+</head>
+<body>
+    <h1>Arrow Function Demo</h1>
+    <script>
+        const numbers = [5,10,15,20,25];
+        // =========== Arrow Function to Control to calculate total =========
+        const total = arr => arr.reduce((sum,n)=>sum+n,0);
+        // =========== Arrow Function  to Fund average ================
+        document.write("<h3> Numbers: </h3>" + numbers.join(",")+"<br>");
+        document.write("Sum = " + total(numbers)+"<br>");
+        document.write("Average = " + average(numbers).toFixed(2));
+    </script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Even and Odd Saparation in an Array </title>
+</head>
+<body>
+    <h1> Even and Odd Saparation in an Array </h1>
+    <script>
+        let arr,limit;
+<!-- ++++++++ Array limit and Read Array Elements-->
+ limit = parseInt(prompt("Enter the Array Limit : "));
+ arr = new Array(n);
+ for(i=0;i<n;i++) {
+    arr[i] = parseInt(prompt("Enter the Array Elements : "));
+ }
+    </script>
+</body>
+</html>

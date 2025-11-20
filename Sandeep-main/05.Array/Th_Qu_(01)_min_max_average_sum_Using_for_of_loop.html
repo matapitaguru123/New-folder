@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <title>Qu_min_max_average_sum_Using_for_of_loop.html</title>
+    </head>
+    <body>
+        <h1>Qu_min_max_average_sum_Using_for_of_loop.html</h1>
+        <script>
+        //++++++++++++ Array of Numbers +++++++++++++++
+            let numbers = [12,45,67,23,89,34];
+        // +++++++++++++ Initialization of Variables +++++++++
+            let sum = 0;
+            let max = numbers[0];
+            let min = numbers[0];
+        // ++++ Display Each Elements & Caluculate the Value Using for_of ++++
+            document.write("<h3> Array Elements : </h3>");
+                for(let num of numbers) {
+                    document.write(num + "<br>");
+                    sum += num; // add to sum
+                    if (num>max) max = num; // To find Largest
+                    if (num<min) min = num; // To find Smallest
+                }
+        // +++ Calculate Average +++
+            let avg = sum / numbers.length;
+        // ++++++++++++++++ Display Results +++++++++++++++++++
+                document.write("<h3> Results : </h3>");
+                document.write("Sum of elemets : " + sum + "<br>");
+                document.write("Average : " + avg + "<br>");
+                document.write("Max : " + max + "<br>");
+                document.write("Min : " + min + "<br>");
+    </script>
+    </body>
+</html>

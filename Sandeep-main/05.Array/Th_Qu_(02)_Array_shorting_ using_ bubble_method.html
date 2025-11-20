@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     
+    <title>Qu.Array_shorting_ using_ bubble Mathod : </title>
+</head>
+<body>
+    <h1> Array_shorting_ using_ bubble_Mathod :  </h1>
+    <script>
+    //++++++++++++ Variable Declaration ++++++++
+    document.write("<hr>");
+    let arr = [1,9,7,98,47,42,14];
+    let n = arr.length;
+        document.write("<h2>Array before Shorting : </h2>")
+        document.write("<h4>Array: [ " + arr + " ]</h4>");
+        document.write("<h4>Number of Elements is : (" + n + ")</h4><hr>");
+    // ++++++++ Shorting Array Using Bubble Method +++++++++++++
+            // ++++ Assending Order ++++
+        for(i=0; i<n-1; i++) {
+            for(j=0; j<n-i-1; j++) {
+                if (arr[j] > arr[j+1]) {
+                let temp = arr[j];
+                    arr[j] = arr[j+1];
+                    arr[j+1] = temp;
+                }
+            }
+        }
+    // +++++++ Display Array After Shoring ++++++++
+        document.write("<h2>Array After Shoring : </h2>");
+        document.write("<h4>Elements in Ascending Order : [ " + arr + " ]</h4>");
+        // +++++ Desending Order++++
+        for(i=0; i<n-1; i++) {
+            for(j=0; j<n-i-1; j++) {
+                if (arr[j] < arr[j+1]) {
+                    let temp = arr[j];
+                    arr[j] = arr[j+1];
+                    arr[j+1] = temp;
+                }
+            }
+        }
+    // +++++++ Display Array After Shoring ++++++++
+        document.write("<h4>Elements in Descending Order : [ " + arr + " ]</h4><hr>");
+    </script>
+</body>
+</html>

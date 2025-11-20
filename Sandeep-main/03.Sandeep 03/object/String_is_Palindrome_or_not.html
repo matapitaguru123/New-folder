@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Palindrome or not </title>
+</head>
+<body>
+    <h2>Checking The Given String is a Palindrome or not </h2>
+    <script>
+        var str,reverse,l,i;
+        str = prompt("Enter the String to be Checked : ");
+        l = str.length;
+        reverse = "";
+
+        for(i=l-1;i>=0;i--) {
+            reverse = reverse+str.charAt(i);
+        }
+        if(str == reverse) document.write("<br>" + str + " is a Palindrome Word");
+        else document.write( str + " is not a Palindrome Word");
+    </script>
+</body>
+</html>

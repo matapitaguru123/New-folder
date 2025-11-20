@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Qu.05_VIBGYOR</title>
+</head>
+<body>
+    <h1>Qu.05_VIBGYOR</h1>
+    <script>
+// ++++++++++++++++++++ Input by the User ++++++++++++++++++
+
+        let digit = parseInt(prompt("Enter a Digit as denoting a VIBGYOR Colour : (1 to 7)"));
+        let colour;
+// +++++++++++++++++++ Perform Operatioin Using Switch ++++++++++++++++++++++
+        switch( digit) {
+            case 1:
+                color = "V - Violet";
+                break;
+            case 2: 
+                colour = "I - Indigo";
+                break;
+                case 3:
+                colour = "B - Blue";
+                break;
+            case 4: 
+                colour = "G - Green";
+                break;
+            case 5:
+                colour = "Y - Yellow";
+                break;
+            case 6:
+                colour = "O - Orange";
+                break;
+            case 7: 
+                colour = " R - Red";
+                break;
+            default:
+                colour = " Error! You have entered a Wrong Input."
+            }
+// ++++++++++++++++++++ Display the Result +++++++++++++++++
+        document.write("You have entered : " +digit+ ". & Your Colour's Name is in Word form : " + colour);
+    </script>
+</body>
+</html>

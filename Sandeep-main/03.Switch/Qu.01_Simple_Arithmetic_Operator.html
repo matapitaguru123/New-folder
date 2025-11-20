@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Qu.01Simple Arithmetic Operator Using Switch.</title>
+</head>
+<body>
+    <h1> Qu.01 Simple Arithmetic Operator Using Switch</h1>
+    <Script>
+    //++++++++ Input by User +++++++++++
+    let num1 = parseFloat(prompt("Enter the first number : "));
+    let Operator = prompt("Enter Operator ( +,-,*,/,%):");
+    let num2 = parseFloat(prompt("Enter the Second number : "));
+    let result;
+    // +++++++ Perform Operation Using Switch +++++++++
+    switch (Operator){
+        case '+' : 
+            result = num1 + num2;
+            break;
+        case '-' : 
+            result = num1 - num2;
+            break;
+        case '*' : 
+            result = num1 * num2;
+            break;
+        case '/' : 
+            if (num2 !==0)
+            result = num1 / num2;
+            else
+            result =" Error! Division can't by Zero"
+            break;
+        case '%' : 
+            result = num1 % num2;
+            break;
+        default : 
+            result = "Invalid Operator!";
+    }
+    // +++++++++ Display the result (Simple Form)
+        document.write("Result : " +num1+"" +Operator+"" +num2+ "=" +result);
+    </Script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     
+    <title>Example_of_Using_forEach_Input_by_User </title>
+</head>
+<body>
+    <h1> Example_of_Using_forEach_Input_by_User :</h1>
+    <script> 
+        // ++++ Declare an Array of Colors +++++++
+            var limit, i, colors;
+            limit = parseInt(prompt("Enter the Value of Limits : "));
+            colors = new Array();
+        // Using for loop to insert Color Name in Array
+            for ( i=0; i<limit; i++) {
+                colors[i] = prompt("Enter Your Colors Name : ");
+            }
+
+        document.write("<h3> List of Colors : </h3>");
+
+    // +++++ Use forEach to Display of each Colors ++++ 
+            colors.forEach(function(color,index){
+                document.write((index+1) + "." + color + "<br>");
+            });
+    // ++++ display total Numbers of Colors +++++++
+             document.write("<h3> Total Colors : " + colors.length  + "<br>" );
+    </script>
+</body>
+</html>

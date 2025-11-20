@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Result sheet of a trainee</title>
+    </head>
+    <body>
+        <h3>Result sheet of a trainee</h3>
+        <script>
+    // Input & initialization
+        let net,js,php,python,mySql;
+        net=parseInt(prompt("Enter the Mark of Networking :"));
+        js=parseInt(prompt("Enter the Mark of javaScript :"));
+        php=parseInt(prompt("Enter the Mark of PHP :"));
+        python=parseInt(prompt("Enter the Mark of Python :"));
+        mySql=parseInt(prompt("Enter the Mark of MySQL :"));
+    //+++++ Calculation of Total Marks Total Marks, Percentage and Result ++++
+        let totalMark=parseInt((net+js+php+python+mySql));
+        let percentage=parseInt((totalMark/5).toFixed(2));
+        let result;
+            if (net<30 || js<30 || php<30 || python<30 || mySql<30){
+                result = "Fail!";
+            } else {    
+                result = "Pass!";
+            }
+    //+++++++++++++++ Grade Calculation +++++++++++++++++++++++++
+        let grade="";
+        if(percentage >=90){
+            grade = "A+";
+        } else if(percentage>=80){
+            grade = "A";
+        }else if(percentage>=70 ){
+             grade = "B+";
+        }else if(percentage>=60 ){
+             grade = "B";
+        }else if(percentage>=50 ){
+             grade = "C+";
+        }else if(percentage>=40 ){
+             grade = "C";
+        }else if(percentage>=30 ){
+             grade = "D";
+        }else if(percentage<30){
+             grade = "E";
+        }
+        //document.write("<br> Result : " + result);
+
+        // Mam Output display in table++++++++++++
+        document.write("<table border ='1' cellpadding = '4' cellspacing = '1'>");
+        document.write("<tr><th> Subject </th><th> Marks </th></tr>");
+        document.write("<tr><td> Networking </td><td>"+net+"</td></tr>");
+        document.write("<tr><td> javaScript </td><td>"+js+"</td></tr>");
+        document.write("<tr><td> PHP </td><td>"+php+"</td></tr>");
+        document.write("<tr><td> Python </td><td>"+python+"</td></tr>");
+        document.write("<tr><td> MySQL </td><td>"+mySql+"</td></tr>");
+
+        document.write("<tr><th> Total Marks </th><th>" +totalMark+" </th></tr>");
+        document.write("<tr><th> percentage  </th><th>" +percentage+" </th></tr>");
+        document.write("<tr><th> Grade </th><th>" + grade +" </th></tr>");
+        document.write("<tr><th> Result </th><th>" +result+" </th></tr>");
+        document.write("</table>");
+    </script>
+
+    </body>
+</html>
