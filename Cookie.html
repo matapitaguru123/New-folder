@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Cookies CURD Operatiions : </title>
+    </head>
+    <body>
+        <h1>Cookies CURD Operation</h1>
+        <button onclick="createCookies()">Create Cookies</button>
+        <button onclick="readCookies()">Read Cookies</button>
+        <button onclick="updateCookies()">Update Cookies</button>
+        <button onclick="deletecookies()">Delecte Cookies</button>
+        <p id="output"></p>
+        <script>
+        let output = document.getElementById("output");
+        function createCookies() {
+        document.cookie = "name=Sandeep";
+        output.innerHTML="Cookies Created";
+        }
+        function readCookies() {
+        let cookies = document.cookie;
+            if (cookies) {
+                output.innerHTML="Cookies found and cookies is :"+cookies;
+            } else { 
+                output.innerHTML="Cookies Not Found!" 
+            }
+        }
+        function updateCookies() {
+            document.cookie = "name=sandeep Pal";
+            output.innerHTML= "Cookies Updated";
+        }
+        function deletecookies() {
+            document.cookie="name=; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+            output.innerHTML="Cooking Deleted";
+        }
+    </script>
+    </body>
+</html>

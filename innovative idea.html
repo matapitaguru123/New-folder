@@ -1,0 +1,33 @@
+from pptx import Presentation
+
+prs = Presentation()
+
+# Title slide
+slide = prs.slides.add_slide(prs.slide_layouts[0])
+title = slide.shapes.title
+subtitle = slide.placeholders[1]
+title.text = "Smart Attendance System Using Face Recognition"
+subtitle.text = "Tech: Python, OpenCV, Flask/Django, SQLite/MySQL"
+
+# Slides content
+content = [
+    ("Introduction",
+     "A web/mobile-based system that captures face using webcam and auto-marks attendance."),
+    ("Key Technologies",
+     "• Python\n• OpenCV\n• Flask/Django\n• SQLite/MySQL"),
+    ("Features",
+     "• Live face detection\n• Auto attendance marking\n• Attendance reports\n• Admin login and dashboard"),
+    ("System Workflow",
+     "1. Capture face via webcam\n2. Face recognition\n3. Mark attendance\n4. Generate reports"),
+    ("Benefits",
+     "• Fast & accurate\n• Reduces proxy attendance\n• Easy reporting\n• Real-time monitoring"),
+]
+
+for title_text, body_text in content:
+    slide = prs.slides.add_slide(prs.slide_layouts[1])
+    slide.shapes.title.text = title_text
+    slide.placeholders[1].text = body_text
+
+# Save
+prs.save("Smart_Attendance_System_PPT.pptx")
+print("PPT Generated Successfully!")

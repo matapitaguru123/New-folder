@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Product Details</title>
+    </head>
+    <body>
+        <h1>Sending the Product Details to the Server by Using AJAX</h1>
+        <script>
+    // ================ Function Creation ====================
+        function sendFormData() {
+            // +++ Creating XMLHttpRequest Object +++
+                var zhttp = new XMLHttpRequest();
+                const mFormEle = document.querySelector("#mForm");
+            // +++ Creating Form Data Object +++
+                const myForm = new FormData(mFormEle);
+            //++++++++ Creating Calllback Function to handle the response +++++++
+                zhttp.onreadystatechange = function() {
+                   if(this.readyState==4 && this.status==201) {
+                        document.getElementById("example").innerHTML=this.responseText;
+                        console.log("form Data Posted Successfully");
+                    }
+                };
+            // ++++++++ Post/Add form data on the server +++++++++
+                zhttp.open("POST", "https://jsonplaceholder.typicode.com/todos", true);
+            // ++++++++ Sending the request to the server +++++++++
+                zhttp.send(new FormData(mFormEle));       
+        }
+    </script>
+        <!--Creating Simple Form-->
+        <center>
+            <form id="mForm">
+                <h2>Enter the Request Data</h2>
+                <label for=pProductName">Product Name</label>
+                <input id="productName" type="text" name="pName"><br><br>
+                <label for="pId"> Product Id</label>
+                <input id="pId" type="number" name="pId"><br><br>
+                <label for="band">Brand</label>
+                <input id="brand" type="text" name="brand"><br><br>
+                <label for="Price"></label>
+                <input for="price" type="number" name="price"><br><br>
+                <button type="button" onclick="sendFormData()"> Submit Record/button</button>
+            </form>
+                <div id="example"></div>
+        </center>
+        </body>
+</html>

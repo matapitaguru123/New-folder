@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <center> 
+        <div>
+    <h1>User Id and Password Validation </h1>
+<!-- User Id Input -->
+User ID :    
+<input type="text" id="userId" placeholder="Enter Your User ID">
+    <p id = "userIdMessage"></p>
+<!-- Password Input -->
+Password :    
+<input type="password" id="password" placeholder="Enter Your Password">
+    <p id = "passwordMessage"></p>
+<!-- Validation Button -->
+ <button onclick="validateform()">Validate</button>
+</div>
+
+<script>
+// ===== JavaScript Validation for both user ID & Password =========
+    function validateform() {
+        let userId = document.getElementById("userId").value;
+        let password = document.getElementById("password").value;
+        let userIdMessage = document.getElementById("userIdMessage");
+        let passwordMessage = document.getElementById("passwordMessage");
+    // ====== Regular Expression for User Id validation ==========
+        const userIdRegex = /^[a-zA-Z0-9]{4,}$/;
+    // ===== Regular Expression for Password Validation =========
+        const passwordRegex = /^[a-zA-Z0-9!@#$%?]{8,}$/;
+    
+    // ++++++++++++ Validate User Id ++++++++++++++
+        if (userIdRegex.test(userId)) {
+            userIdMessage.style.color = "green";
+            userIdMessage.textContent = "Valid UserId !!";
+        } else {
+            userIdMessage.style.color = "Red";
+            userIdMessage.textContent = "User Id Must be in appropriate form";
+        }
+    //  ++++++++++ Validate Password +++++++++++
+        if (passwordRegex.test(password)) {
+            passwordMessage.style.color = "green";
+            passwordMessage.textContent = "Strong Password !!";
+        } else {
+            passwordMessage.style.color = "Red";
+            passwordMessage.textContent = "Password Must be in appropriate Form";
+        }
+    }
+</script>
+    </center>
+</body>
+</html>
