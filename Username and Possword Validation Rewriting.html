@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>UserId and Password Validation</title>
+    </head>
+    <body>
+        <center>
+            <div>
+                <h4>UserId and Password Validation again Testing</h4>
+                User ID : <input type="text" id="userId" placeholder="Enter your User Id">
+                <p id="userIdMessage"></p>
+                Password : <input type="password" id="password" placeholder="Enter your password">
+                <p id="passwordMessage"></p>
+                <button onclick="validateForm()"> Validate User ID & Password </button>
+            </div>
+        <!-- Validation Part in JS -->
+         <script>
+            function validateForm() {
+                const userId = document.getElementById("userId").value;
+                const userIdMessage = document.getElementById("userIdMessage");
+                const password = document.getElementById("password").value;
+                const passwordMessage = document.getElementById("passwordMessage");
+            // Regix Expression for User ID
+                const RegixUserId = /^(?=.*[A-Za-z])(?=.*[\d])[A-Za-z\d]{5,}$/
+            // Regix Expression for Password
+                const  RegixPassword = /^(?=.*[A-Za-z])(?=.*[\d])(?=.*[!@#$%^&*])[A-za-z\d!@#$%^&*]{8,}$/
+            // ========validate User ==========
+                if(RegixUserId.test(userId)) {
+                     userIdMessage.style.color = "green";
+                     userIdMessage.textContent ="User ID is Valid!"
+                } else {
+                    userIdMessage.style.color = "red";
+                    userIdMessage.textContent = "User ID must be at least 5 character long with alphanumerical"
+                }
+                if (RegixPassword.test(password)) {
+                    passwordMessage.style.color = "green";
+                    passwordMessage.textContent = "Strong Password!"
+                }else {
+                    passwordMessage.style.color = "red";
+                    passwordMessage.style.textContent = "your password should be at least 8 character and have one alphanumeric and special character."
+                }
+            }
+         </script>
+        </center>
+    </body>
+</html>
